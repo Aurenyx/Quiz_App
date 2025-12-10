@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Gen Quiz</string>
+    <string name="appbar">Quiz</string>
+    <string name="welcome">Welcome</string>
+    <string name="name_edittext">Name</string>
+    <string name="start">Let\'s Start!</string>
+    <string name="name">Please enter your name</string>
+    <string name="flagQuestion">Guess The Country</string>
+    <string name="submitBtn">Submit</string>
+    <string name="flag_quiz">FLAG QUIZ</string>
+    <string name="result">RESULT</string>
+</resources>
